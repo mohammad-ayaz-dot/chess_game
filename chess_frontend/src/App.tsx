@@ -1,12 +1,18 @@
 
+import { BrowserRouter, Route, Routes } from "react-router-dom"
+import Landing from "./screens/Landing"
+import Game from "./screens/Game"
 function App() {
 
 
   return (
     <>
-     <button className="p-2 bg-amber-300 rounded cender">
-      Join Game
-     </button>
+    <BrowserRouter>
+       <Routes>
+        <Route path="/" element ={<Landing/>}/>
+        <Route path="/game" element={<Game/>}/>
+       </Routes>
+   </BrowserRouter>
     </>
   )
 }
