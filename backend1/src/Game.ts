@@ -34,6 +34,7 @@ export class Game{
     }){
         //Validate the type of move using zod
         if(this.countMove%2 === 0 && socket !== this.player1){
+            console.log("Inside 1")
             // console.log(this.player1==socket)
             // console.log(this.countMove)
             // console.log("Inside 1")

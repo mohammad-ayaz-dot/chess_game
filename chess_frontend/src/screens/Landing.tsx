@@ -1,4 +1,5 @@
 import {useNavigate} from "react-router-dom"
+import Button from "../components/Button"
 export default function Landing(){
 const navigate = useNavigate()
     return(
@@ -17,11 +18,10 @@ const navigate = useNavigate()
                    </div>
 
                     <div className="mt-4 flex justify-center">
-                        <button onClick={()=>{
-                            navigate("/game")
-                        }} className=" bg-green-500 text-2xl rounded-4xl hover:bg-green-700 text-white font-bold py-4 px-8">
+                        <Button onclick={()=>navigate("/game")}>
                             Play Online
-                        </button>
+                        </Button>
+
                       </div> 
                     </div>
                 </div>
